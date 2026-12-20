@@ -24,7 +24,7 @@ Generated directly by `python examples/run_laminar_naca0012.py`:
 ## Quick Start
 
 ```bash
-git clone https://github.com/m-sai-deekshit/Airfoil-CFD-Solver.git
+git clone https://github.com/deekshu674-creator/Airfoil-CFD-Solver.git
 cd Airfoil-CFD-Solver
 pip install -e ".[dev]"
 
@@ -45,7 +45,7 @@ python examples/run_laminar_naca0012.py
 
 If you use this software in academic research, engineering analysis, publications or derivative computational studies, please acknowledge the original software and cite the appropriate version.
 
-- **APA:** Deekshit, M. S. (2026). *Airfoil-CFD-Solver* (Version 1.0.0) [Computer software]. GitHub. https://github.com/m-sai-deekshit/Airfoil-CFD-Solver (ORCID: https://orcid.org/0009-0009-6354-6872)
+- **APA:** Deekshit, M. S. (2026). *Airfoil-CFD-Solver* (Version 1.0.0) [Computer software]. GitHub. https://github.com/deekshu674-creator/Airfoil-CFD-Solver (ORCID: https://orcid.org/0009-0009-6354-6872)
 - **BibTeX:**
 ```bibtex
 @software{Deekshit2026_AirfoilCFD,
@@ -53,7 +53,7 @@ If you use this software in academic research, engineering analysis, publication
   title   = {{Airfoil-CFD-Solver}: 2D Incompressible Laminar Navier--Stokes Solver},
   year    = {2026},
   version = {1.0.0},
-  url     = {https://github.com/m-sai-deekshit/Airfoil-CFD-Solver},
+  url     = {https://github.com/deekshu674-creator/Airfoil-CFD-Solver},
   orcid   = {https://orcid.org/0009-0009-6354-6872},
   license = {MIT}
 }

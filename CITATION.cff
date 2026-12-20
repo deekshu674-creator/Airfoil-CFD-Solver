@@ -8,8 +8,8 @@ authors:
     email: "deekshu674@gmail.com"
     affiliation: "Department of Aeronautical Engineering, MVJ College of Engineering, Bengaluru, India"
     orcid: "https://orcid.org/0009-0009-6354-6872"
-repository-code: "https://github.com/m-sai-deekshit/Airfoil-CFD-Solver"
-url: "https://github.com/m-sai-deekshit/Airfoil-CFD-Solver"
+repository-code: "https://github.com/deekshu674-creator/Airfoil-CFD-Solver"
+url: "https://github.com/deekshu674-creator/Airfoil-CFD-Solver"
 abstract: >-
   2D incompressible laminar Navier-Stokes airfoil CFD solver featuring finite-difference
   verification utilities, Numba-accelerated Red-Black SOR pressure-Poisson routines,
@@ -30,5 +30,5 @@ preferred-citation:
   title: "Airfoil-CFD-Solver: 2D Incompressible Laminar Navier-Stokes Solver with Rhie-Chow Artificial Compressibility and Projection Modules"
   version: "1.0.0"
   year: 2026
-  url: "https://github.com/m-sai-deekshit/Airfoil-CFD-Solver"
+  url: "https://github.com/deekshu674-creator/Airfoil-CFD-Solver"
   license: MIT
