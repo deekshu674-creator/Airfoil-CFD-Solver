@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--6354--6872-A6CE39.svg)](https://orcid.org/0009-0009-6354-6872)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25559822.svg)](https://doi.org/10.5281/zenodo.25559822)
 
 A Python CFD learning and research codebase combining finite-difference verification modules, Numba-accelerated Red–Black SOR Poisson routines, and an upgraded **Rhie–Chow stabilized Chorin artificial-compressibility solver (`converged_laminar.py`)** that eliminates collocated checkerboard pressure oscillations and central-advection instability.
 
