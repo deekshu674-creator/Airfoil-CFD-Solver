@@ -1,9 +1,9 @@
 {
   "title": "Airfoil-CFD-Solver: 2D Incompressible Laminar Navier-Stokes Solver with Rhie-Chow Artificial Compressibility and Projection Modules",
   "upload_type": "software",
-  "version": "1.0.0",
-  "publication_date": "2026-12-14",
-  "license": "MIT",
+  "version": "1.0.1",
+  "publication_date": "2026-12-23",
+  "license": "mit",
   "description": "2D incompressible laminar Navier-Stokes airfoil CFD solver featuring verified finite-difference operators, Numba Red-Black SOR pressure-Poisson routines, and a converged upwind Rhie-Chow artificial-compressibility NACA 0012 solver.",
   "creators": [
     {
@@ -12,7 +12,13 @@
       "orcid": "0009-0009-6354-6872"
     }
   ],
-  "keywords": ["CFD", "Navier-Stokes", "NACA 0012", "artificial compressibility", "finite difference"],
+  "keywords": [
+    "CFD",
+    "Navier-Stokes",
+    "NACA 0012",
+    "artificial compressibility",
+    "finite difference"
+  ],
   "related_identifiers": [
     {
       "scheme": "url",
